@@ -1,52 +1,41 @@
 # 👋 Hi, I'm MohamadHosein Roohiamini
 
-🎯 **Senior .NET Developer** with 10+ years of experience building scalable, high-performance systems using .NET Core, Kotlin, Clean Architecture, and modern DevOps practices.
+🎯 **Technical Manager & CTO | Senior Backend Engineer | .NET | Software Architecture** 
+I'm a Software Engineer and Technical Leader with **11+ years of experience** building enterprise-grade software, distributed systems, and scalable backend applications.
 
+My primary focus is backend engineering and software architecture, with extensive experience in the .NET ecosystem, Microservices, Domain-Driven Design, and distributed systems.
+
+Currently, I serve as a **Technical Manager & CTO at ICS**, leading a 10-person engineering team and overseeing the technical direction and architecture of enterprise platforms.
+
+Alongside my technical leadership responsibilities, I maintain hands-on experience in backend engineering and production systems.
+
+*Core Expertise*
+
+- Backend Engineering: C#, .NET, ASP.NET Core, Web API
+- Architecture: Microservices, DDD, Clean Architecture, Vertical Slice Architecture
+- Distributed Systems: CQRS, Event-Driven Architecture, RabbitMQ, MassTransit
+- Databases: SQL Server, Redis, Elasticsearch
+- ORM & Data Access: Entity Framework Core, Dapper
+- Workflow Automation: Camunda BPM
+- DevOps: Docker, Kubernetes, CI/CD
+- Testing: xUnit, Moq, Unit Testing
+
+*Professional Focus*
+
+- Designing scalable and maintainable enterprise systems
+- Building distributed and event-driven architectures
+- Defining technical strategies and architectural standards
+- Leading engineering teams and mentoring developers
+- Improving system reliability, performance, and maintainability
+- Solving complex backend and production engineering challenges
 ---
 
-## 🌍 Open to Global Opportunities
-
-I'm currently exploring new opportunities with innovative and impact-driven teams — whether **remote** or **relocation-supported**.
-
-With a strong record in designing enterprise-level systems, leading engineering teams, and delivering mission-critical software, I’m ready to contribute globally.
-
-📬 If you're hiring or looking to collaborate, let’s connect!
-
----
-
-## 🚀 Developer Portfolio
-
-### 🧩 Scalable Microservices Ecosystem
-
-- Implementation of 6+ scalable services processing **50,000+ daily records** using **.NET Core**, **Microservices**, and **DDD**
-- Applied **CQRS**, **Camunda BPM**, **RabbitMQ**, **MassTransit** to boost event handling by ~40%
-- Ensured **99.9% uptime** with **Hangfire**, **Redis**, and fault-tolerant design
-- 150+ unit tests with **XUnit** and **95% coverage**
-- Reduced deployment time **by 75%** using **Docker**, **Kubernetes**, and CI/CD
-- Led weekly code reviews improving team quality & delivery
-
----
-
-### 📈 IELTS8Plus — Language Learning Platform
-
-- CTO & lead dev of platform for **2K+ learners** with video courses, online tests & real-time dashboards
-- Built 30+ APIs in **.NET Core** using **SignalR**, **EF**, **SQL Kata**, **Clean Architecture**, **TDD**
-- Managed team of 6, coordinated roadmap, and oversaw delivery from idea to launch
-- Integrated **SonarQube** for code health & metrics
-
-🔗 [Visit Website](https://www.ielts8plus.ir)
-
----
-
-## ⚙️ Tech Stack Highlights
-
-- **Back-end**: .NET Core, C#, Kotlin, Microservices, EF, Dapper, SQL Kata
-- **Front-end**: JavaScript, jQuery, ASP.NET Razor, ReactJS
-- **Architecture**: Clean Architecture, DDD, CQRS, Camunda BPM
-- **DevOps**: Docker, Kubernetes, CI/CD, Git, Swagger
-- **Testing**: XUnit, Moq, JUnit, TDD
-- **Tools**: Redis, Hangfire, Elasticsearch, SonarQube, Jira
-
+## 🌍 Current Interests
+I'm interested in opportunities involving:
+- Senior Backend Engineering
+- Technical Leadership
+- Software Architecture
+- Engineering Management
 ---
 
 ## 📄 Download My Resume
